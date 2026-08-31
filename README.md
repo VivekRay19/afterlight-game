@@ -112,9 +112,9 @@ The player needs no external hardware. Their smartphone acts as an in-universe s
 | 🟠 **ELEVATED** | `1.20 - 2.50 µSv/h` | `[⚠️ EVACUATE ZONE]` | Turn toward decreasing ($\downarrow$) gradient |
 | 🔴 **HIGH** | `> 2.50 µSv/h` | `[🚨 LETHAL FLUX]` | Critical hazard; immediate shelter required |
 
-### 📡 3. 256-Bit Encrypted Quantum Comms & Emoji Transmitter
+### 📡 3. 256-Bit Encrypted Quantum Comms & 10-Emoji Transmitter
 - **Emergency Band (142.85 MHz)**: Send and receive encrypted peer-to-peer transmissions across the regional mesh network.
-- **36-Glyph Tactical Emoji Transmitter**: Built-in specialized emoji panel categorized into **SURVIVAL** (`☢️`, `☣️`, `🛡️`, `📡`, `📍`, `💧`, `🎒`, `⚠️`, `🆘`, `🔋`, `⚡`, `🗺️`, `🔦`, `💊`, `🏕️`, `🤖`) and **REACTIONS** (`🤝`, `👍`, `👎`, `🫡`, `👋`, `👀`, `💀`, `🔥`, `💥`, `🚨`, `🛑`, `❤️`, `🏃`, `🎯`, `⏳`, `💯`).
+- **10-Glyph Tactical & Wellness Emoji Transmitter**: Built-in specialized 10-emoji panel designed for rapid, non-distracting walking check-ins (`💧`, `🚶`, `🧘`, `📍`, `🔋`, `🤝`, `☀️`, `🎯`, `⚠️`, `💚`).
 
 ### 📖 4. Official Survivor Field Manual (`ESA-SFM-2026`)
 - **Interactive In-World Guide**: 8 core systems tutorials, hardware diagnostic schematics, and campaign-unlocked deep wasteland intel.

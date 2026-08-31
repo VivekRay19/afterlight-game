@@ -213,14 +213,14 @@ export const MANUAL_SECTIONS: ManualSection[] = [
         "The FRIENDS & COMMS terminal establishes direct 256-bit encrypted quantum links across emergency survival bands (142.85 MHz).",
         "Through this terminal, you will receive Commander Vance's tactical broadcasts, emergency sector bulletins, and direct transmissions from verified allies.",
         "Your comms module monitors link integrity through four distinct operational states: STABLE (clean 2-way handshake), WEAK (packet loss occurring), UNSTABLE (heavy ionization noise), and LOST / OFFLINE (signal cutout requiring repositioning).",
-        "Quick tactical preset phrases and the newly integrated 36-glyph Tactical Emoji Transmitter enable rapid, unambiguous coordination during high-stress field scenarios.",
+        "Quick tactical preset phrases and the newly integrated 10-glyph Tactical Emoji Transmitter enable rapid, unambiguous coordination during high-stress field scenarios.",
       ],
       diagramType: "comms",
       technicalData: [
         { label: "CARRIER FREQUENCY", value: "142.85 MHz EMERGENCY BAND", status: "nominal" },
         { label: "ENCRYPTION CIPHER", value: "AES-256 QUANTUM PROTOCOL", status: "nominal" },
         { label: "LINK LATENCY", value: "< 120 MS REALTIME RELAY", status: "nominal" },
-        { label: "EMOJI TRANSMITTER", value: "36 TACTICAL GLYPHS EQUIPPED", status: "nominal" },
+        { label: "EMOJI TRANSMITTER", value: "10 SPECIALIZED GLYPHS EQUIPPED", status: "nominal" },
       ],
       callout: {
         type: "important",
