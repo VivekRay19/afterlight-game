@@ -3963,35 +3963,63 @@ export default function GPSPage() {
               )}
             </div>
 
-            {/* QUICK TACTICAL PRESETS */}
+            {/* QUICK TACTICAL & WELLNESS PRESETS */}
             <div className="comms-quick-phrases">
               <button
                 type="button"
                 className="comms-quick-btn"
-                onClick={() => handleSendChatMessage("📍 Head towards my beacon location.")}
+                onClick={() => handleSendChatMessage("📍 Meet me at my beacon location.")}
               >
                 📍 Meet at beacon
               </button>
               <button
                 type="button"
                 className="comms-quick-btn"
-                onClick={() => handleSendChatMessage("🛡️ Sector is secure, regroup here.")}
+                onClick={() => handleSendChatMessage("💧 Hydration refuel logged. Remember to drink water!")}
               >
-                🛡️ Sector clear
+                💧 Hydrate
               </button>
               <button
                 type="button"
                 className="comms-quick-btn"
-                onClick={() => handleSendChatMessage("⚠️ Danger detected nearby, maintain cover.")}
+                onClick={() => handleSendChatMessage("🚶 On the move completing physical steps.")}
               >
-                ⚠️ Caution
+                🚶 Walking
               </button>
               <button
                 type="button"
                 className="comms-quick-btn"
-                onClick={() => handleSendChatMessage("🎒 I have supplies ready to trade.")}
+                onClick={() => handleSendChatMessage("🧘 Taking a 60-second mindful posture & breathing pause.")}
               >
-                🎒 Supplies ready
+                🧘 Mindful pause
+              </button>
+              <button
+                type="button"
+                className="comms-quick-btn"
+                onClick={() => handleSendChatMessage("🤝 Checking in on you ally. You are not alone!")}
+              >
+                🤝 Ally check-in
+              </button>
+              <button
+                type="button"
+                className="comms-quick-btn"
+                onClick={() => handleSendChatMessage("💚 Vital signs optimal, feeling great!")}
+              >
+                💚 Vitality OK
+              </button>
+              <button
+                type="button"
+                className="comms-quick-btn"
+                onClick={() => handleSendChatMessage("⚠️ Sedentary fatigue warning. Taking a screen break.")}
+              >
+                ⚠️ Fatigue alert
+              </button>
+              <button
+                type="button"
+                className="comms-quick-btn"
+                onClick={() => handleSendChatMessage("🎯 Daily physical wellness objective completed!")}
+              >
+                🎯 Goal met
               </button>
             </div>
 
